@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leeward Product Management Toolkit is now live in the Claude Plugin marketplace | Edgecaser LLC</title>
+<meta name="description" content="My PM-in-a-box skillset is now live in the Claude Plugin marketplace. It can help you prioritize what to build and pressure-test a PRD before you commit.">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+
+<style>
+:root{
+--bg:#FAF9F5;
+--surface:rgba(17,20,14,.04);
+--text:#11140E;
+--muted:rgba(17,20,14,.64);
+--line:rgba(17,20,14,.12);
+--accent:#34603F;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--font-sans,Geist,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif);background:var(--bg);color:var(--text);line-height:1.7;}
+a{text-decoration:none;color:inherit;}
+.wrap{max-width:780px;margin:0 auto;padding:0 28px;}
+.pg-top{display:flex;justify-content:space-between;align-items:center;padding:22px max(28px, calc((100% - 980px) / 2));}
+.pg-top img{height:40px;display:block;}
+.pg-top nav a{margin-left:22px;text-decoration:none;color:var(--text);font-size:15px;}
+.pg-top nav a.pg-btn{color:var(--bg);}
+.pg-btn{display:inline-block;background:var(--text);color:var(--bg);text-decoration:none;border-radius:8px;padding:14px 28px;font-weight:600;font-size:16px;}
+.pg-btn:hover{background:#2B2F28;}
+.hero{padding:72px 0 36px;}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:8px 12px;color:var(--accent);font-family:var(--font-mono,"JetBrains Mono",ui-monospace,monospace);font-size:12px;letter-spacing:0;text-transform:uppercase;}
+.hero h1{font-size:48px;line-height:1.1;margin:18px 0 14px;font-weight:600;letter-spacing:0;}
+.hero .sub{font-size:21px;color:var(--muted);max-width:680px;}
+.meta{margin-top:18px;color:var(--muted);font-size:14px;}
+.meta a{color:var(--accent);}
+.divider{height:1px;background:var(--line);margin:30px 0 0;}
+.content{padding:50px 0 90px;}
+.content h2{font-size:30px;margin:44px 0 14px;}
+.content h3{font-size:22px;margin:30px 0 10px;}
+.content p{font-size:19px;color:rgba(17,20,14,.82);margin:0 0 22px;}
+.content ul,.content ol{padding-left:24px;margin:10px 0 28px;}
+.content li{font-size:18px;color:rgba(17,20,14,.82);margin:8px 0;}
+.content a{color:var(--accent);}
+.content code{font-family:var(--font-mono,"JetBrains Mono",ui-monospace,monospace);font-size:.88em;background:var(--surface);padding:2px 6px;border-radius:4px;}
+.quote{margin:40px 0;padding:26px 30px;border-left:3px solid var(--accent);background:var(--surface);color:var(--text);font-size:22px;line-height:1.5;}
+.highlight{color:var(--accent);font-weight:700;}
+figure{margin:36px 0;}
+figure img{width:100%;border-radius:8px;border:1px solid var(--line);display:block;}
+figcaption{color:var(--muted);font-size:14px;margin-top:10px;text-align:center;}
+.cta{margin-top:64px;padding:38px;border-radius:8px;background:var(--text);color:var(--bg);}
+.cta h3{margin:0 0 12px;font-size:30px;line-height:1.12;}
+.cta p{color:rgba(250,249,245,.78);font-size:18px;}
+.btn{display:inline-block;margin-top:12px;background:var(--bg);color:var(--text);padding:13px 22px;border-radius:8px;font-weight:700;}
+.pg-footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;}
+.pg-footer .pg-inner{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:22px;padding:26px max(28px, calc((100% - 980px) / 2));}
+.pg-footer p{margin:0;color:var(--muted);}
+.pg-footer nav{display:flex;gap:16px;flex-wrap:wrap;justify-content:flex-end;}
+.pg-footer a{color:var(--text);text-decoration:none;}
+.pg-footer a:hover{text-decoration:underline;}
+img.heroimg{width:100%;border-radius:8px;margin:32px 0;border:1px solid var(--line);}
+@media(max-width:900px){.hero h1{font-size:40px}.content p,.content li{font-size:18px}}
+@media(max-width:600px){.hero h1{font-size:32px}.hero .sub{font-size:18px}.content h2{font-size:26px}.pg-top{flex-wrap:wrap;gap:10px}.pg-top img{height:36px}.pg-top nav{display:flex;flex-wrap:wrap;gap:8px 14px;width:100%}.pg-top nav a{margin-left:0;font-size:14px}.pg-footer nav{justify-content:flex-start}}
+.refs{margin-top:56px;border-top:1px solid var(--line);}
+.content .refs li{font-size:16px;}
+.content code{overflow-wrap:anywhere;}
+.content .cta p{color:rgba(250,249,245,.78);}
+.content .cta a.btn{color:var(--text);}
+@media(max-width:836px){.hero.wrap,.content.wrap{padding-left:28px;padding-right:28px;}}
+</style>
+</head>
+
+<body>
+
+<header class="pg-top">
+<img src="/product-assets/00-edgecaser-08b-logo.png" alt="Edgecaser LLC logo">
+<nav><a href="/">Home</a><a href="/services.html">Services</a><a href="/use-cases.html">Use cases</a><a href="/about.html">About</a><a href="/blog/" aria-current="page">Blog</a><a class="pg-btn" href="/contact.html#book">Book a call</a></nav>
+</header>
+
+<section class="hero wrap">
+<span class="tag">Product management tools</span>
+<h1>Leeward Product Management Toolkit is now live in the Claude Plugin marketplace</h1>
+<p class="sub">A free, open-source PM-in-a-box that can help you prioritize what to build and pressure-test a PRD before you commit.</p>
+<div class="meta">Ian Brillembourg, Edgecaser LLC &middot; 5 min read</div>
+<div class="divider"></div>
+</section>
+
+<main class="content wrap">
+
+<img class="heroimg" src="assets/leeward-product-management-toolkit.png" alt="The Leeward icon: a sailboat with cream sails and a copper hull on blue waves.">
+
+<p>I'm going to share my PM-in-a-box skillset, which is now live in the <a href="https://claude.ai/customize/plugins/id/5de28d59-28f6-44e2-a960-74f5c42ec645%40anthropic-plugin-directory">Claude Plugin marketplace</a>. It can help you prioritize what to build and pressure-test a PRD before you commit. I'd love your feedback and hope to persuade you to give it a go.</p>
+
+<h2>Tell me what you don't know.</h2>
+<p>The vast majority of users have an intuitive (if not always conscious) sense that certain models behave in a different way to others. They respond to queries and challenges in different ways and will often go for different answers. They can also tell you what they think you want to hear: a <a href="https://arxiv.org/abs/2310.13548">2023 study of sycophancy</a> found it in all five of the AI assistants it tested.</p>
+<p>To get a handle on model bias and how to avoid it, I ran a structured exercise last spring. I had Claude and GPT <a href="/posts/when-llms-judge-llms.html">judge the same 13 debates</a>, and they leaned toward opposite sides. I then ran both through the same <a href="/posts/conflict-harness-claude-gpt.html">product management scenarios</a> and looked at how they handled the evidence, assumptions, calculations, and final recommendations. When key inputs were missing, they often made them up. One output included a fraud figure of 0.3 to 1.8% that wasn't in anything I'd given it, and another cited an internal document that didn't exist. This led to a useful habit: asking the model what it is missing.</p>
+<p>I don't trust a PM who is never wrong, never uncertain. Uncertainty is the norm in this job. I always want to know where the model is certain and where it's not. I want Leeward to help you distinguish between evidence and assumption. It's designed to separate evidence, assumptions and missing information, and to cite the inputs it's used. It's also designed to state its level of confidence in the recommendation and name the validation steps that would reduce the uncertainty (e.g. a customer interview, an experiment, a data check). That gives you a consistent way of judging what the output knows, what it's inferring and what would be needed to improve the quality of the decision.</p>
+
+<h2>Who’s in the driver's seat?</h2>
+<p>Someone recently asked me to define Slop. In my opinion, an output is slop when the model creating it makes more key decisions than the user. My answer is a structured approach that keeps the user in the driver's seat for the key decisions. Leeward asks for the context and decisions it's missing, and it's told to label its own suggestions as proposals and never present them as decisions you've made. Anything nobody has decided, like an owner or a date, stays marked as open. It's still a language model predicting text, but Leeward follows a specific set of steps for each kind of work, with rules for what counts as evidence and what a finished document must include. Leeward includes an adversarial review, the infamous “red team.” Its only job is to find what's wrong: claims with no support, hedged decisions, mismatched data, unsupported or hidden assumptions, and more.</p>
+<p>Leeward’s processes draw on frameworks you may recognize, including:</p>
+
+<h3>Discovery</h3>
+<ul>
+<li><a href="https://github.com/EdgeCaser/shipwright/blob/main/plugins/leeward/skills/jobs-to-be-done/SKILL.md">Jobs to Be Done</a> (Clayton Christensen, Tony Ulwick): what customers are trying to get done, and where they're underserved</li>
+<li><a href="https://github.com/EdgeCaser/shipwright/blob/main/plugins/leeward/skills/opportunity-solution-tree/SKILL.md">Opportunity Solution Trees</a> (Teresa Torres): connect goals to customer opportunities, solutions, and tests</li>
+<li><a href="https://github.com/EdgeCaser/shipwright/blob/main/plugins/leeward/skills/discovery-interview-prep/SKILL.md">The Mom Test</a>: customer interview questions that don't fish for compliments</li>
+</ul>
+
+<h3>Strategy and pricing</h3>
+<ul>
+<li><a href="https://github.com/EdgeCaser/shipwright/blob/main/plugins/leeward/skills/positioning-statement/SKILL.md">Positioning</a> (April Dunford, Geoffrey Moore): who it's for and why it wins</li>
+<li><a href="https://github.com/EdgeCaser/shipwright/blob/main/plugins/leeward/skills/prioritization-advisor/SKILL.md">RICE, Kano and MoSCoW</a>: ways to decide what to build first</li>
+<li><a href="https://github.com/EdgeCaser/shipwright/blob/main/plugins/leeward/skills/pricing-strategy/SKILL.md">Van Westendorp and Gabor-Granger</a>: research methods for what people will pay</li>
+</ul>
+
+<h3>Delivery</h3>
+<ul>
+<li><a href="https://github.com/EdgeCaser/shipwright/blob/main/plugins/leeward/skills/prd-development/SKILL.md">Working Backwards</a> (Amazon): a PRD that starts with the press release</li>
+<li><a href="https://github.com/EdgeCaser/shipwright/blob/main/plugins/leeward/skills/okr-authoring/SKILL.md">OKRs</a> (John Doerr): goals with measurable results</li>
+</ul>
+
+<h3>Pressure-testing</h3>
+<ul>
+<li><a href="https://github.com/EdgeCaser/shipwright/blob/main/plugins/leeward/skills/pre-mortem/SKILL.md">Pre-mortem</a> (Gary Klein): assume it failed, then work out why</li>
+<li><a href="https://github.com/EdgeCaser/shipwright/blob/main/plugins/leeward/skills/adversarial-review/SKILL.md">Adversarial review</a>: challenge a finished document on evidence, decisiveness, scope, specificity, and honesty</li>
+</ul>
+<p>The <a href="https://github.com/EdgeCaser/shipwright/blob/main/plugins/leeward/README.md#skills">full list of all 48 skills</a> is in the README.</p>
+
+<h2>Who's using it</h2>
+<p>I've been testing Leeward in my consulting practice for the last eight months, and I use it regularly. I shared it with friends and peers first, and they were very encouraging.</p>
+<p>Besides me, I know of three people who are using it regularly as of this writing: two experienced product management leaders and a VP of strategy. Their feedback has been positive and useful in practice.</p>
+<p>I hope more people use it and help me improve it. More importantly, I hope it helps many people make better product decisions more easily.</p>
+
+<h2>Give it a whirl!</h2>
+<ol>
+<li>You can find Leeward <a href="https://claude.ai/customize/plugins/id/5de28d59-28f6-44e2-a960-74f5c42ec645%40anthropic-plugin-directory">here</a> in the plugin directory. Search for 'Leeward' and add the Leeward Product Management Toolkit. In Claude Code, run <code>/plugin install leeward-product-management-toolkit@anthropic-plugin-directory</code>.</li>
+<li>In Claude Code, type <code>/leeward:start</code> and it'll ask you what you're working on.</li>
+<li>Or try <code>/leeward:challenge</code> on things like a statement or a document.</li>
+</ol>
+<p>You can also just ask in plain English. If you do then make sure you mention Leeward by name so that Claude knows to use it.</p>
+<p>If something doesn't work, or you have an idea, email me at <a href="mailto:contact@edgecaser.com">contact@edgecaser.com</a> or <a href="https://github.com/EdgeCaser/shipwright/issues">open an issue on GitHub</a>. It's still called Shipwright there. Please include a few sentences on what you were doing and what went wrong.</p>
+<p>Thank you very much!</p>
+
+<h2>Earlier posts</h2>
+<ul>
+<li><a href="/posts/when-llms-judge-llms.html">When LLMs Judge LLMs, Who Judges the Judges?</a>, April 2026</li>
+<li><a href="/posts/conflict-harness-claude-gpt.html">I Built a Conflict Harness to Compare Claude and GPT. The Hardest Part Was Trusting the Judge</a>, April 2026</li>
+</ul>
+
+<div class="cta">
+<h3>Tried Leeward? Tell me how it went.</h3>
+<p>I'd like to hear what worked and what didn't.</p>
+<a class="btn" href="mailto:contact@edgecaser.com?subject=Leeward">Email me</a>
+</div>
+
+<div class="refs">
+<h2>References</h2>
+<ol>
+<li>Mrinank Sharma et al., <a href="https://arxiv.org/abs/2310.13548">Towards Understanding Sycophancy in Language Models</a>, arXiv, 2023</li>
+<li>Gary Klein, <a href="https://hbr.org/2007/09/performing-a-project-premortem">Performing a Project Premortem</a>, Harvard Business Review, September 2007</li>
+</ol>
+</div>
+
+</main>
+
+<footer class="pg-footer">
+<div class="pg-inner">
+<p>&copy; Edgecaser LLC</p>
+<nav aria-label="Footer"><a href="/contact.html#book">Book a call</a><a href="/blog/">Blog</a><a href="mailto:contact@edgecaser.com">Email</a><a href="https://www.linkedin.com/in/ianbrillembourg">LinkedIn</a></nav>
+</div>
+</footer>
+
+</body>
+</html>
